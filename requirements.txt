@@ -1,0 +1,8 @@
+# Core Windows GUI, COM drag-and-drop & WinEvent titlebar tracking
+pywin32>=306
+
+# Optional: UI Automation window/session detection (Codex / Antigravity / DeepSeek / Multica)
+pywinauto>=0.6.8
+
+# Optional: Reading DeepSeek Harness (.jsonl.zstd) local session logs
+zstandard>=0.22.0

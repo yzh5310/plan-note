@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak*
+config.toml
+*.log
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+.venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
